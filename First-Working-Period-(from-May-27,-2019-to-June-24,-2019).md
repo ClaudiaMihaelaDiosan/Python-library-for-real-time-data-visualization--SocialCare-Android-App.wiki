@@ -85,6 +85,83 @@ It also have to be mention that I couldn’t find any application that uses Liqu
 
 STRATEGIC PLANNING OF TYPE SWOT
 
+![image](https://user-images.githubusercontent.com/36296848/59883177-8538cf80-93b4-11e9-80d0-66a6548e3216.png)
+
+As can be seen in the SWOT-type strategic planning, it would be necessary to find simple solutions when managing the resources that the user would donate, since to a large extent the application depends on volunteers.
+
+
+As for the implementation of the application, there should be no problems and neither very high costs.
+
+
+MARKETING PLAN
+
+The marketing plan indicates the main marketing strategies or commercial strategies that will be used to serve the target market.
+
+In case that the application will be publish, it will be available for download on Google Play.
+
+In this case, the initial plan would be to launch the application with a free (free) payment model, available for the Android platform. Although the application will be available for free.
+
+After launching the application, it would take an advertising campaign in social networks, specialized media or even flyers with information to make the application known.
+
+As part of the functionalities that could be included in the future, it would be an option to share the history of the people in need through the Bluetooth Beacon device as mentioned above in the market study.
+
+
+OBJECTIVES
+
+With this application, it is intended to achieve the following objectives:
+
+Reduce severe material deprivation among users of the application.
+
+Provide a new system to help people without resources.
+
+Encourage the use of new technologies in everyday situations such as the Liquid Galaxy screens that can be included in different events or public departments 
+
+Make the delivery service of basic products faster and more efficient to help people in need.
+
+Encourage the relationship between the two main types of users of the application, the people without resources and the people who can help. In this way, we could find a new way of raising awareness among people.
+
+
+
+TARGET AUDIENCES
+
+Given the main functionalities and the way of proceeding of the application, it could be said that the target audience could be any person with the ability to use a mobile phone and who has the resources and willingness to help with both, resources and time, in the case of the people who offers as volunteer.
+
+
+DEVELOPING PROCESS
+
+We’ll have two main user profiles: 
+
+DONOR: this user will have the possibility to see all the profiles of the persons who need help. The donor can choose a profile and donate things like food,  clothes, a workplace, lodging, or hygiene products.The donor can do it personally or request the help of a volunteer person who will deliver the products for him.He can also can send a message through a form if he know some person who needs help.
+
+	It has to be mentioned that when a donor enters to see a in need person profile, 
+the information, the location and needs of this person will be shown on the Liquid 
+Galaxy screen.The system will show this people location, together with a bubble 
+where it will be shown a schedule, and this information mentioned above.
+
+VOLUNTEER: this user will act like an admin,it will complete and manage the profiles of one or several people in need, talking to them and, in case that someone wants to donate them something should facilitate the delivery of the products.
+
+
+Below, it will be described each of the pages developed in the Android Application.
+
+LOGIN PAGE ELEMENTS:
+
+Username EditText 
+Password EditText
+Sign In Button
+Google Sign In Button
+Create Account TextView
+Forgot Password TextView
+Menu with options: -> About Us
+          -> Statistics
+
+EditText  - A user interface element for entering and modifying text.
+Choosing the input type configures the keyboard type that is shown, acceptable characters, and appearance of the edit text. For example, if you want to accept a secret number, like a unique pin or serial number, you can set inputType to "numericPassword". An inputType of "numericPassword" results in an edit text that accepts numbers only, shows a numeric keyboard when focused, and masks the text that is entered for privacy.
+
+TextView - A user interface element that displays text to the user.
+
+Button - A user interface element the user can tap or click to perform an action. To display a button in an activity, you have to add a button to the activity's layout XML file
+
+
 
 
 
