@@ -13,4 +13,6 @@ Android 8.0 has also gained significant market share and now accounts for 8.28% 
  
 The most popular operating systems on mobile for April 2018 are detailed below.
 
+![image](https://user-images.githubusercontent.com/36296848/59883091-3f7c0700-93b4-11e9-88ce-0837812e7eda.png)
+
 
