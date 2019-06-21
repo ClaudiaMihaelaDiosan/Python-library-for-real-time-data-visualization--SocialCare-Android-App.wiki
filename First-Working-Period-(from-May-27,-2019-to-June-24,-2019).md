@@ -164,6 +164,8 @@ Button - A user interface element the user can tap or click to perform an action
 Google Sign In - https://developers.google.com/identity/sign-in/android/start-integrating
 Integrating the google sign in method into the application
 
+Using OAuth 2.0 to Access Google APIs - https://developers.google.com/identity/protocols/OAuth2?hl=es
+
 
 
 
