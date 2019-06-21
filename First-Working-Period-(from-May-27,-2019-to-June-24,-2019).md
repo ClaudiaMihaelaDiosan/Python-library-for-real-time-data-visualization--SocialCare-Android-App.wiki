@@ -161,6 +161,9 @@ TextView - A user interface element that displays text to the user.
 
 Button - A user interface element the user can tap or click to perform an action. To display a button in an activity, you have to add a button to the activity's layout XML file
 
+Google Sign In - https://developers.google.com/identity/sign-in/android/start-integrating
+Integrating the google sign in method into the application
+
 
 
 
