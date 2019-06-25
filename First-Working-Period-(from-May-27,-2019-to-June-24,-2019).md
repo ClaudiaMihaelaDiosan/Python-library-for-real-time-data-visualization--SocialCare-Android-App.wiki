@@ -166,6 +166,8 @@ Integrating the google sign in method into the application
 
 Using OAuth 2.0 to Access Google APIs - https://developers.google.com/identity/protocols/OAuth2?hl=es
 
+25/06-19 - Today I am investigate what type of database can I include in the Android App. For now I think on the possibility of including it with Json
+
 
 
 
