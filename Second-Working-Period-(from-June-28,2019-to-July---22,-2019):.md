@@ -8,6 +8,7 @@ Try json with android:
 
 Install json server: npm install -g json-server
 Create a db.json file with some data : gedit db.json  
+
 {
   "posts": [
     { "id": 1, "title": "json-server", "author": "typicode" }
@@ -18,6 +19,8 @@ Create a db.json file with some data : gedit db.json
   "profile": { "name": "typicode" }
 }
 
+
 Start JSON Server: json-server --watch db.json
+
 go to:  go to http://localhost:3000/posts/1
 
