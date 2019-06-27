@@ -1,4 +1,6 @@
-25/06-19 - Today I am investigate what type of database can I include in the Android App. For now I think on the possibility of including it with Json.
+**25/06-19** 
+
+Today I am investigate what type of database can I include in the Android App. For now I think on the possibility of including it with Json.
 
 https://www.androidtutorialpoint.com/networking/json-parsing-tutorial-android/
 
@@ -25,7 +27,9 @@ Start JSON Server: json-server --watch db.json
 go to:  go to http://localhost:3000/posts/1
 
 
-**26/06 - 27/06 ->**
+
+**26/06 - 27/06 **
+
 
 I decided to use MongoDB
 
