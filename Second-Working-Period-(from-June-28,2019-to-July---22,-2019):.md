@@ -43,8 +43,6 @@ MongoDB enables you to meet the demands of modern apps with a technology foundat
 2.  A distributed systems design – allowing you to intelligently put data where you want it.
 3.  A unified experience that gives you the freedom to run anywhere – future-proofing your work and eliminating vendor lock-in. 
 
-https://www.learn2crack.com/2016/09/android-user-registration-login-node-server.html
-
 https://www.mongodb.com/download-center
 
 Installed mongodb on server: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
