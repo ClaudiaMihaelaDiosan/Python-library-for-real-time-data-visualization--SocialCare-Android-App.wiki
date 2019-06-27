@@ -192,7 +192,7 @@ Using OAuth 2.0 to Access Google APIs - https://developers.google.com/identity/p
 ***
 
 
-**25/06-19**
+**25/06/19**
 
 Today I am investigate what type of database can I include in the Android App. For now I think on the possibility of including it with Json
 
