@@ -1,6 +1,7 @@
 Use Case Development:
 In this part the mobile application will be treated:
 
+**27/05 - 31/05**
 Project goal:
 
 The development of a mobile application is motivated by the need to position itself in the mobile application market, including an innovative application that does not currently have many competitors in the sector. This application would provide a new channel of opportunities, a new and different product, taking advantage of technology.
@@ -106,6 +107,10 @@ After launching the application, it would take an advertising campaign in social
 As part of the functionalities that could be included in the future, it would be an option to share the history of the people in need through the Bluetooth Beacon device as mentioned above in the market study.
 
 
+***
+
+**03/06 - 07/06**
+
 OBJECTIVES
 
 With this application, it is intended to achieve the following objectives:
@@ -121,10 +126,15 @@ Make the delivery service of basic products faster and more efficient to help pe
 Encourage the relationship between the two main types of users of the application, the people without resources and the people who can help. In this way, we could find a new way of raising awareness among people.
 
 
+***
+
+**10/06/19 - 21/06/2019**
 
 TARGET AUDIENCES
 
 Given the main functionalities and the way of proceeding of the application, it could be said that the target audience could be any person with the ability to use a mobile phone and who has the resources and willingness to help with both, resources and time, in the case of the people who offers as volunteer.
+
+
 
 
 DEVELOPING PROCESS
@@ -141,6 +151,8 @@ where it will be shown a schedule, and this information mentioned above.
 VOLUNTEER: this user will act like an admin,it will complete and manage the profiles of one or several people in need, talking to them and, in case that someone wants to donate them something should facilitate the delivery of the products.
 
 
+
+
 Below, it will be described each of the pages developed in the Android Application.
 
 LOGIN PAGE ELEMENTS:
@@ -154,6 +166,8 @@ Forgot Password TextView
 Menu with options: -> About Us
           -> Statistics
 
+
+
 EditText  - A user interface element for entering and modifying text.
 Choosing the input type configures the keyboard type that is shown, acceptable characters, and appearance of the edit text. For example, if you want to accept a secret number, like a unique pin or serial number, you can set inputType to "numericPassword". An inputType of "numericPassword" results in an edit text that accepts numbers only, shows a numeric keyboard when focused, and masks the text that is entered for privacy.
 
@@ -164,9 +178,21 @@ Button - A user interface element the user can tap or click to perform an action
 Google Sign In - https://developers.google.com/identity/sign-in/android/start-integrating
 Integrating the google sign in method into the application
 
+
+***
+
+
+**24/06/19**
+
 Using OAuth 2.0 to Access Google APIs - https://developers.google.com/identity/protocols/OAuth2?hl=es
 
-25/06-19 - Today I am investigate what type of database can I include in the Android App. For now I think on the possibility of including it with Json
+
+***
+
+
+**25/06-19**
+
+Today I am investigate what type of database can I include in the Android App. For now I think on the possibility of including it with Json
 
 
 
