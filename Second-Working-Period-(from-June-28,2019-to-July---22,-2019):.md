@@ -24,3 +24,29 @@ Start JSON Server: json-server --watch db.json
 
 go to:  go to http://localhost:3000/posts/1
 
+
+**26/06 - 27/06 ->**
+
+I decided to use MongoDB
+
+MongoDB is an open-source, document-oriented database. It is classified as NoSQL database, which supports dynamic schemas. Here data is stored in JSON format. MongoDB is made up of collections and documents.
+Collection: Group of MongoDB documents. It consists of one or more documents that can have a similar set of properties.
+Document: is a set key-value pairs. As mentioned earlier, these documents have a dynamic schema
+
+I will connect my Android App to MongoDB on a remote server.
+
+MongoDB is an open-source, general purpose database.Instead of storing data in rows and columns as a relational database does, MongoDB uses a document data model, and stores a binary form of JSON documents called BSON. Documents contain one or more fields, and each field contains a value of a specific data type, including arrays and binary data. Documents are stored in collections, and collections are stored in databases. It may be helpful to think of documents as roughly equivalent to rows in a relational database; fields as equivalent to columns; and collections as tables. There are no fixed schemas in MongoDB, so documents can vary in structure and can be adapted dynamically.MongoDB provides full index support, including secondary, compound, and geospatial indexes. MongoDB also features a rich query language, atomic update modifiers, text search, the Aggregation Framework for analytics similar to SQL GROUP BY operations, and MapReduce for complex in-place data analysis.Built-in replication with automated failover provides high availability. Auto-sharding enables horizontal scaling for large deployments. MongoDB also provides native, idiomatic drivers for all popular programming languages and frameworks to make development natural.
+
+MongoDB enables you to meet the demands of modern apps with a technology foundation that enables you with:
+
+1.  The document data model – presenting you the best way to work with data.
+2.  A distributed systems design – allowing you to intelligently put data where you want it.
+3.  A unified experience that gives you the freedom to run anywhere – future-proofing your work and eliminating vendor lock-in. 
+
+https://www.learn2crack.com/2016/09/android-user-registration-login-node-server.html
+
+https://www.mongodb.com/download-center
+
+Installed mongodb on server: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+
+
