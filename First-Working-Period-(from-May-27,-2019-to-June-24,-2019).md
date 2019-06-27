@@ -145,7 +145,7 @@ We’ll have two main user profiles:
 
 **DONOR: **this user will have the possibility to see all the profiles of the persons who need help. The donor can choose a profile and donate things like food,  clothes, a workplace, lodging, or hygiene products.The donor can do it personally or request the help of a volunteer person who will deliver the products for him.He can also can send a message through a form if he know some person who needs help.
 
-	It has to be mentioned that when a donor enters to see a in need person profile, 
+It has to be mentioned that when a donor enters to see a in need person profile, 
 the information, the location and needs of this person will be shown on the Liquid 
 Galaxy screen.The system will show this people location, together with a bubble 
 where it will be shown a schedule, and this information mentioned above.
