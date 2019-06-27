@@ -2,6 +2,8 @@ Use Case Development:
 In this part the mobile application will be treated:
 
 **27/05 - 31/05**
+
+
 Project goal:
 
 The development of a mobile application is motivated by the need to position itself in the mobile application market, including an innovative application that does not currently have many competitors in the sector. This application would provide a new channel of opportunities, a new and different product, taking advantage of technology.
