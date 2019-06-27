@@ -28,7 +28,7 @@ go to:  go to http://localhost:3000/posts/1
 
 
 
-**26/06 - 27/06 **
+**26/06 - 27/06**
 
 
 I decided to use MongoDB
