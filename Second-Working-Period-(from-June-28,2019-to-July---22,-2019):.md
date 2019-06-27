@@ -33,7 +33,7 @@ go to:  go to http://localhost:3000/posts/1
 **26/06 - 27/06**
 
 
-I decided to use MongoDB
+**I decided to use MongoDB**
 
 MongoDB is an open-source, document-oriented database. It is classified as NoSQL database, which supports dynamic schemas. Here data is stored in JSON format. MongoDB is made up of collections and documents.
 Collection: Group of MongoDB documents. It consists of one or more documents that can have a similar set of properties.
