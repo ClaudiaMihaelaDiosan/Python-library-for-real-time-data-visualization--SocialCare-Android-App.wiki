@@ -54,3 +54,27 @@ https://www.mongodb.com/download-center
 Installed mongodb on server: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 
 
+***
+
+
+**28/06/19**
+
+Java driver for MongoDB 
+
+Introduction
+The official MongoDB Java Driver providing both synchronous and asynchronous interaction with MongoDB.
+Features
+
+BSON Library
+A standalone BSON library, with a new Codec infrastructure that you can use to build high-performance encoders and decoders without requiring an intermediate Map instance.
+
+MongoDB Driver
+An updated Java driver that includes the legacy API as well as a new generic MongoCollection interface that complies with a new cross-driver CRUD specification.
+
+MongoDB Async Driver
+A callback-based asynchronous driver. Note that this driver is now deprecated in favor of the Reactive Streams Java Driver
+
+MongoDB Reactive Streams Java Driver
+The official MongoDB Reactive Streams Java Driver, providing asynchronous stream processing with non-blocking back pressure for MongoDB.
+
+Fully implements the Reactive Streams API for providing interop with other reactive streams within the JVM ecosystem.
