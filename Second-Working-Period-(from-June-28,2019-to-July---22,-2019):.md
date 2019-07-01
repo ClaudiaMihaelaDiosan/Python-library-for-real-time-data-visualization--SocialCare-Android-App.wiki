@@ -83,3 +83,27 @@ A callback-based asynchronous driver. Note that this driver is now deprecated in
 The official MongoDB Reactive Streams Java Driver, providing asynchronous stream processing with non-blocking back pressure for MongoDB.
 
 Fully implements the Reactive Streams API for providing interop with other reactive streams within the JVM ecosystem.
+
+
+***
+
+
+_**01/07/19**_
+
+After investigating Java driver I realize that it only can connect on a database located on localhost, so I have to discard it.
+
+Next option:  build a little API, which accesses the database and delivers the results to the app.
+
+https://carlosazaustre.es/como-crear-una-api-rest-usando-node-js/
+
+
+First, I will make some tests with MongoDB database, taking into account that I never used it before.So, I will create a MongoDB database, import a file and a collection, so I can realize some CRUD operations.CRUD stands for create, read, update and delete.This termes are the foundation for all interactions with the database.
+
+
+First: mongoimport --db test --collection restaurants --drop --file  primer-dataset.json
+
+
+Json file containing all tests:
+
+https://github.com/ClaudiaMihaelaDiosan/GSoc-2019--Python-library-for-real-time-data-visualization/blob/master/crud-operations-mongodbTest.js
+
