@@ -107,3 +107,98 @@ Json file containing all tests:
 
 https://github.com/ClaudiaMihaelaDiosan/GSoc-2019--Python-library-for-real-time-data-visualization/blob/master/crud-operations-mongodbTest.js
 
+
+***
+
+_**03/07/2019**_
+
+**_Login Activity_**
+
+https://github.com/Learn2Crack/android-login-registration-authentication-server
+
+https://github.com/Learn2Crack/android-login-registration-authentication-client
+
+We will create a method called checkDataEntered() to validate the email and password fields.
+
+ First, we will comprove that the EditText is empty:
+
+        boolean isEmpty(EditText text) {
+        CharSequence str = text.getText().toString();
+        return TextUtils.isEmpty(str);
+    }
+
+
+
+***
+
+
+**_04/07/2019_**
+
+Looking to implement the LoginActivity, I realize that I’m not doing it right, because, I have to do it all in backend.So, I will investigate about Docker.I will put the mongodb database on dockerhub and than create the Node API that contains the IP of the mongoDB database.In the Android Application I will use the POST and GET method.
+
+Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow a developer to package up an application with all of the parts it needs, such as libraries and other dependencies, and ship it all out as one package. By doing so, thanks to the container, the developer can rest assured that the application will run on any other Linux machine regardless of any customized settings that machine might have that could differ from the machine used for writing and testing the code.
+
+In a way, Docker is a bit like a virtual machine. But unlike a virtual machine, rather than creating a whole virtual operating system, Docker allows applications to use the same Linux kernel as the system that they're running on and only requires applications be shipped with things not already running on the host computer. This gives a significant performance boost and reduces the size of the application.
+
+And importantly, Docker is open source. This means that anyone can contribute to Docker and extend it to meet their own needs if they need additional features that aren't available out of the box.
+
+**First step: Install Docker**
+
+* First off, let's make sure that we are using a clean system. Run the apt updater.
+
+apt-get update
+
+* Install packages to allow apt to use a repository over HTTPS
+
+    apt-get install apt-transport-https ca-certificates curl software-properties-common
+
+
+* Add Docker’s official GPG key
+
+    curl -fsSL https://download.docker.com/linux/ubuntu/gpg | apt-key add -
+
+* Use the following command to set up the stable repository.
+
+    add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+
+* Install Docker CE
+    apt-get update
+    apt-get install docker-ce
+
+* If you decide not to run Docker as the root user, you will need to create a non-root user.
+
+    adduser user
+    usermod -aG docker user
+
+
+* Restart the Docker service.
+   systemctl restart docker
+
+* Run the Docker hello-world container to test if the installation completed successfully.
+
+    docker run hello-world
+
+* Lastly, enable Docker to run when your system boots.
+
+    systemctl enable docker
+
+
+
+Docker Hub - Docker Hub is the world's easiest way to create, manage, and deliver your teams' container applications.
+
+https://www.youtube.com/watch?v=Cv292D_8NN0
+
+
+https://docs.docker.com/samples/library/mongo/
+
+https://hub.docker.com/r/ageapps/docker-node-mongo
+
+https://medium.com/statuscode/dockerising-a-node-js-and-mongodb-app-d22047e2806f
+
+
+https://stormpath.com/blog/tutorial-build-rest-api-mobile-apps-using-node-js
+
+https://developer.okta.com/signup/
+
+https://linuxconfig.org/install-atom-on-ubuntu-18-04-bionic-beaver-linux
+
