@@ -202,3 +202,25 @@ https://developer.okta.com/signup/
 
 https://linuxconfig.org/install-atom-on-ubuntu-18-04-bionic-beaver-linux
 
+
+
+***
+
+**_05/07/2019_**
+
+Today I create a Test CRUD API, I connect a mongoDB database to it with the mongoose library and now I will connect a simple android application to make simple operations so I can test it before include this on my project.
+
+To create the API I used Node JS, for the mongoDB databases, Robo3T and to test all I use Postman.
+
+https://www.youtube.com/watch?v=4Xq2FUJvE-c
+
+I used this tutotial: https://www.callicoder.com/node-js-express-mongodb-restful-crud-api-tutorial/
+
+We can find it on the next repository:
+
+https://github.com/ClaudiaMihaelaDiosan/GSoc2019---TestNodeAPI---MongoDB--AndroidApp
+
+
+
+
+
