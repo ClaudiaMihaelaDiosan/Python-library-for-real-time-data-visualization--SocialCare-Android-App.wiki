@@ -221,6 +221,88 @@ We can find it on the next repository:
 https://github.com/ClaudiaMihaelaDiosan/GSoc2019---TestNodeAPI---MongoDB--AndroidApp
 
 
+***
+
+**08/07/2019**
+
+Today I will dedicate to implement the API.
+
+## ENTITIES MODEL
+
+
+![Untitled Diagram](https://user-images.githubusercontent.com/36296848/60819724-60a86a00-a1a0-11e9-967b-8cf959b1f275.png)
+
+
+## RESOURCES
+
+/volunteer     
+* Register/ Edit profile
+* Create helpless profile
+* Edit helpless profile
+* Delete helpless profile
+* Send notification to donor ( email)
+
+/volunteer/notification
+
+/helpless
+
+/donor
+* Register / Edit profile
+* Delete profile
+* List helpless profiles
+* View one helpless profile
+
+/admin
+* Change server IP
+
+ ## CREATE RESTFUL CRUD (Create, Retrieve, Update, Delete) API with Node.js AND MongoDB
+
+**_Github repository:_**
+
+https://github.com/ClaudiaMihaelaDiosan/node-API-PythonLibraryForRealTimeDataVisualizationGSoC2019/
+
+1. $mkdir node-API-PythonLibraryForRealTimeDataVisualizationGSoC2019
+2. $cd node-API-PythonLibraryForRealTimeDataVisualizationGSoC2019
+3. npm init - created package.js file 
+4. npm install --save express mongoose body-parser nodemon
+   * Express is a web framework that we’ll be using for building the REST APIs
+   * Body-parser is a module that parses the request (of various content types) and creates a req.body object that we can access in our routes
+   * Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment.
+   * Nodemon nodemon will watch the files in the directory in which nodemon was started, and if any files change, nodemon will automatically restart your node application.
+5. Create file server.js 
+
+First, We import express and body-parser modules. Express, as you know, is a web framework that we’ll be using for building the REST APIs, and body-parser is a module that parses the request (of various content types) and creates a req.body object that we can access in our routes.
+Then, We create an express app, and add two body-parser middlewares using express’s app.use() method. A middleware is a function that has access to the request and response objects. It can execute any code, transform the request object, or return a response.
+Then, We define a simple GET route which returns a welcome message to the clients.
+Finally, We listen on port 3000 for incoming connections.
+Then, we will configuring and connecting to the database by creating a new file database.config.js inside config folder with the following contents:
+
+module.exports = {
+    url: 'mongodb://localhost:27017/easy-notes'
+}
+
+We’ll now import the above database configuration in server.js and connect to the database using mongoose.
+
+Next, We will define the Donor model by creating a new folder called app inside the root folder of the application, then create another folder called models inside the app folder.Next we have to add the routes for the Notes APIs.
+
+We’ll define the controller file that will contain methods for handling all the CRUD operations. Before defining the controller first we will include the routes in server.js:
+
+// Require Notes routes
+require('./app/routes/donor.routes.js')(app);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
