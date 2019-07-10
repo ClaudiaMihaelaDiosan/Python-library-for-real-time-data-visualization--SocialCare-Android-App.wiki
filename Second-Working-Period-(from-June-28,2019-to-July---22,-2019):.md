@@ -312,6 +312,26 @@ https://stormpath.com/blog/tutorial-build-rest-api-mobile-apps-using-node-js
 https://www.npmjs.com/package/stormpath
 
 
+***
+
+_**10/07/2019**_
+
+Today I created a function to comproved that a donor already exists with an email if you try to created for second time, using the findOne function from mongoose.
+
+Next, I added  a function to can edit and update the username of a donor.
+Now, we start with the Volunteer model implementation and we implement the same operations as implemented before for the Donor.
+* Create new volunteer.
+* Get a volunteer by volunteerId.
+* Get all volunteers.
+* Delete a volunteer by volunteerId.
+* Update a volunteer - edit fields: username and Age
+
+
+
+
+
+
+
 
 
 
