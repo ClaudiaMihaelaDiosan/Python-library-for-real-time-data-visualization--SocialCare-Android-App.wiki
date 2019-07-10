@@ -291,6 +291,29 @@ We’ll define the controller file that will contain methods for handling all th
 require('./app/routes/donor.routes.js')(app);
 
 
+***
+
+_**09/07/2019**_
+
+Today I dedicated to implement the API. I created the model and controller for the Donor and the functions to can:
+* Create and save a donor
+* Retrieve a donor by donorId
+* Retrieve all donors 
+* Delete a donor by donorId
+
+_Tutorials used:_
+
+https://vegibit.com/node-js-mongodb-user-registration/
+https://www.youtube.com/watch?v=_EP2qCmLzSE&t=712s
+
+https://www.callicoder.com/node-js-express-mongodb-restful-crud-api-tutorial/
+https://stormpath.com/blog/tutorial-build-rest-api-mobile-apps-using-node-js
+
+https://www.npmjs.com/package/stormpath
+
+
+
+
 
 
 
