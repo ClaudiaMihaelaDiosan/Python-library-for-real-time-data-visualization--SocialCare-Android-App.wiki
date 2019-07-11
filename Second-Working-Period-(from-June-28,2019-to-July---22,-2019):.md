@@ -327,6 +327,21 @@ Now, we start with the Volunteer model implementation and we implement the same 
 * Update a volunteer - edit fields: username and Age
 
 
+***
+
+_**11/07/2019**_
+
+Today I implemented the Helpless model, including the location with an array format like:
+[longitude, latitude] and comproved in the helpless model if there are a profile with the same FirstName, LastName, Birthyear, Birthmonth and Birthyear, than the user can not be created because we consider that already exists.
+
+Created functions: 
+* Find a helpless by helplessId
+* Function to Retrieve and return all helpless from the database
+
+
+
+
+
 
 
 
