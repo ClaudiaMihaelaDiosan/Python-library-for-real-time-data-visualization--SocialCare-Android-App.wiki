@@ -339,6 +339,18 @@ Created functions:
 * Function to Retrieve and return all helpless from the database
 
 
+***
+_**12/07/2019**_
+
+Today I changed the Donor model and added two new fields:
+* donationType:Food, Clothes,Work, Lodging,Hygiene products 
+* helpType: Personally, Through a volunteer
+
+Then, I was investigating about Vue, because I will develop a web Interface to interact with the the backend and see data on the Liquid Galaxy screens without using the Android application. We can see data as number of donors, number of volunteers, number of helpless and location, together with a bubble with helpless information.
+
+
+
+
 
 
 
