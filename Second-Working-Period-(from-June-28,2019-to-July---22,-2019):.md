@@ -349,6 +349,19 @@ Today I changed the Donor model and added two new fields:
 Then, I was investigating about Vue, because I will develop a web Interface to interact with the the backend and see data on the Liquid Galaxy screens without using the Android application. We can see data as number of donors, number of volunteers, number of helpless and location, together with a bubble with helpless information.
 
 
+***
+
+_**15/07/2019**_
+
+Today I’m implementing the Web Interface for the project, so we can connect the API data with the Liquid Galaxy System.
+
+First, I created the main page with the navigation bar with some pages links like: Home, Citites, Homeless, Statistics and About.
+
+Git repository: https://github.com/ClaudiaMihaelaDiosan/hapis-web-interface-GSoc2019
+
+
+
+
 
 
 
