@@ -360,6 +360,32 @@ First, I created the main page with the navigation bar with some pages links lik
 Git repository: https://github.com/ClaudiaMihaelaDiosan/hapis-web-interface-GSoc2019
 
 
+***
+
+
+_**16/07/2019**_
+
+Today I was investigating about how to create a multi pages web application using Vue Js.I created the navigation bar, but I used <a href…> and I think that I should use <router-link..> .
+
+
+_**17/07/2019**_
+
+
+Today I continued with the investigation about Vue Js,and I made the structure of the application. We will have 5 pages:
+* _**Home:**_ this page will include just the name of the app, a short description and the main logos.
+
+* _**Cities:**_ this page will include 3 cities: New York, Lleida and Barcelona. Each of three options will show on the screen the names of the homeless people from that town and on the Liquid Galaxy Screens it will show the location of each of them, together with a bubble with information.
+
+* _**Homless: **_this page will include the total numbers of homeless and we can filter them by City, need or Birthyear. We can see them on the Liquid Galaxy Screens too.
+
+* _**Donors:**_ this page will contain all donors from the database and we can filter them by username, city, type of donation or type of help.
+
+* _**Volunteers:**_ this page will contain all volunteers from the database and we can filter them by username, birthyear or city. 
+
+* _**Statistics:**_ this page will include some statistics of the application like total number of homeless, donors and volunteers. How many donors helped personally and how many through a volunteer and what type of help they offered.
+
+
+
 
 
 
