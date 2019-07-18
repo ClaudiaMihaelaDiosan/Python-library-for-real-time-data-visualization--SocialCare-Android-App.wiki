@@ -376,7 +376,7 @@ Today I continued with the investigation about Vue Js,and I made the structure o
 
 * _**Cities:**_ this page will include 3 cities: New York, Lleida and Barcelona. Each of three options will show on the screen the names of the homeless people from that town and on the Liquid Galaxy Screens it will show the location of each of them, together with a bubble with information.
 
-* _**Homless: **_this page will include the total numbers of homeless and we can filter them by City, need or Birthyear. We can see them on the Liquid Galaxy Screens too.
+* _**Homeless:**_ this page will include the total numbers of homeless and we can filter them by City, need or Birthyear. We can see them on the Liquid Galaxy Screens too.
 
 * _**Donors:**_ this page will contain all donors from the database and we can filter them by username, city, type of donation or type of help.
 
