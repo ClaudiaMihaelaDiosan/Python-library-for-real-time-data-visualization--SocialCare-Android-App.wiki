@@ -38,5 +38,7 @@ Today I implemented the function to get all the data from mongodb database and a
 
 Next, we can see how the data is send to the API that adds the placemarks.
 
+![Screenshot from 2019-07-31 09-19-27](https://user-images.githubusercontent.com/36296848/62193730-aa880880-b378-11e9-9a62-2fbde0ac942c.png)
+
 
 
