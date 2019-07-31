@@ -24,3 +24,19 @@ Today I introduced data of different profiles into the Mongodb database, so then
 _****29/07/19****_
 
 Today I continued with the data and I was investigate about how can I throw all this data from the database and show it at the same time on the LG main screens.
+
+
+***
+
+_**30/07/19**_
+
+https://vuejs.org/v2/cookbook/using-axios-to-consume-apis.html#Base-Example
+
+axios - a promise-based HTTP client.
+
+Today I implemented the function to get all the data from mongodb database and add a placemark to the Liquid Galaxy screens using axios.
+
+Next, we can see how the data is send to the API that adds the placemarks.
+
+
+
