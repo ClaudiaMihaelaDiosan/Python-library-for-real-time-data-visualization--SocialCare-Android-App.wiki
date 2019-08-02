@@ -41,4 +41,15 @@ Next, we can see how the data is send to the API that adds the placemarks.
 ![Screenshot from 2019-07-31 09-19-27](https://user-images.githubusercontent.com/36296848/62193730-aa880880-b378-11e9-9a62-2fbde0ac942c.png)
 
 
+_**31/07/19**_
+
+Today I was fixed the axios method, because yesterday it was printing the same data always, so I had to change it so that the loop can be done correctly.
+
+
+_**01/07/19**_
+
+Today I was implementing the flyTo function and I was doing tests on the Liquid Galaxy, to comprove that all work fine.
+
+
+
 
